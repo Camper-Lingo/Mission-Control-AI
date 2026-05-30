@@ -1,0 +1,43 @@
+========================================================================
+             GLOBAL SOLUTION 2026.1 - MISSION CONTROL AI
+========================================================================
+Curso: Ciência da Computação (FIAP)
+Disciplina: Prompt Engineering and Artificial Intelligence
+Professor: Jorge Luiz Gomes
+========================================================================
+
+------------------------------------------------------------------------
+INTEGRANTES E IDENTIFICACÃO DO GRUPO:
+------------------------------------------------------------------------
+- João Pedro Camperlingo — RM: 568957 — Turma: 1CCPG
+- Lucas Silva de Abreu — RM: 572321 — Turma: 1CCPG
+
+Modalidade de Entrega:
+[ ] Individual
+[x] Dupla
+[ ] Trio
+
+------------------------------------------------------------------------
+ENTREGÁVEIS OBRIGATÓRIOS (Preencha com seus links reais):
+------------------------------------------------------------------------
+Link do Repositório GitHub (Deve estar PÚBLICO):
+https://github.com/SEU_USUARIO/mission-control-ai
+
+Link do Vídeo de Demonstracão no YouTube (Deve estar como NÃO LISTADO):
+https://www.youtube.com/watch?v=SEU_ID_DO_VIDEO
+
+------------------------------------------------------------------------
+DADOS DO PROJETO:
+------------------------------------------------------------------------
+Trilha Selecionada: Trilha 1 — AgroSat (Sensoriamento Agrícola)
+Satélite Simulado: AgroSat-1 (Sensoriamento multiespectral em órbita baixa)
+Setor de Impacto Terrestre: Agronegócio Brasileiro (Gestão de safras, seguros e irrigação)
+Modelo de IA Utilizado: gpt-oss:120b via Ollama Cloud API
+
+========================================================================
+INSTRUÇÕES PARA O GRUPO:
+1. Complete o preenchimento de seus nomes, RMs e links acima.
+2. Certifique-se de que o repositório no GitHub está configurado como PÚBLICO.
+3. Certifique-se de que o vídeo de demonstração de até 3 minutos no YouTube está configurado como NÃO LISTADO.
+4. Salve este arquivo com a nomenclatura exigida pela FIAP (ex: GS_2026_1_GrupoXX_TURMA.txt) e faça o upload no portal da instituição antes de 23h55 do prazo final!
+========================================================================

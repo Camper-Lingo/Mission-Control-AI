@@ -1,0 +1,10 @@
+{
+    "ciclo": 11,
+    "cenario": "bateria_critica",
+    "temperatura_payload": 22.01092786612828,
+    "bateria": 13.569051781920505,
+    "ndvi_calibration": 0.900553909530195,
+    "armazenamento": 54.79204962865394,
+    "estabilidade_atitude": 0.032535737492105934,
+    "downlink_ativo": false
+}

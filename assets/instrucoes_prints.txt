@@ -1,0 +1,36 @@
+========================================================================
+           🚀 INSTRUÇÕES PARA AS PRINTS DO SEU REPOSITÓRIO GITHUB 🚀
+========================================================================
+
+A rubrica de avaliacão da FIAP (Frente 2) exige no mínimo 2 prints reais do sistema funcionando localizadas dentro da pasta `assets/` e linkadas no seu `README.md`.
+
+Como você está executando localmente na sua máquina, siga este passo a passo super simples para tirar as melhores prints e garantir a nota máxima:
+
+------------------------------------------------------------------------
+📸 PASSO A PASSO DE CAPTURA:
+------------------------------------------------------------------------
+1. Abra o seu terminal do Windows (PowerShell ou CMD) e inicie o projeto:
+   python main.py
+
+2. PRINT 1 — Banner Inicial e Status Nominal:
+   - Assim que o banner inicial "AgroSat TUI" carregar com a tabela colorida, tire um print da tela inteira ou apenas do console.
+   - Salve a imagem na pasta 'assets/' com o nome exato:
+     screenshot_normal.png (ou screenshot_banner.png)
+
+3. PRINT 2 — Alerta Crítico e Análise da IA:
+   - No terminal interativo, digite o comando secreto de depuracão para forçar uma bateria fraca:
+     /cenario bateria_critica
+   - Agora, digite:
+     /status
+     (Isso vai desenhar uma tabela vermelha de status crítico e o alerta lógico disparado pelo Python!).
+   - Por fim, faça uma pergunta para a IA, por exemplo:
+     Como isso afeta o produtor de grãos?
+   - A IA vai responder com uma análise espetacular traduzindo a bateria fraca para prejuízos terrestres no agronegócio do Brasil.
+   - Tire um print dessa tela inteira mostrando a tabela vermelha de status crítico e a resposta rica da IA!
+   - Salve a imagem na pasta 'assets/' com o nome exato:
+     screenshot_alerta.png (ou screenshot_análise.png)
+
+4. PRONTINHO!
+   O seu 'README.md' já está previamente configurado e com os links apontando para estas imagens de forma automática.
+   Isso demonstrará aos professores avaliadores o seu cuidado absoluto com o design e capricho visual do projeto!
+========================================================================

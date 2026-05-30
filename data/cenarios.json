@@ -1,0 +1,47 @@
+{
+    "nominal": {
+        "descricao": "Operação normal e calibração ótima dos sensores do AgroSat-1.",
+        "temperatura_payload": 21.5,
+        "bateria": 92.0,
+        "ndvi_calibration": 0.95,
+        "armazenamento": 35.0,
+        "estabilidade_atitude": 0.02,
+        "downlink_ativo": true
+    },
+    "superaquecimento": {
+        "descricao": "Sensor multiespectral operando sob calor crítico onboard.",
+        "temperatura_payload": 58.5,
+        "bateria": 72.0,
+        "ndvi_calibration": 0.91,
+        "armazenamento": 42.0,
+        "estabilidade_atitude": 0.03,
+        "downlink_ativo": true
+    },
+    "bateria_critica": {
+        "descricao": "Esgotamento crítico das baterias principais no espaço.",
+        "temperatura_payload": 18.0,
+        "bateria": 14.5,
+        "ndvi_calibration": 0.88,
+        "armazenamento": 55.0,
+        "estabilidade_atitude": 0.04,
+        "downlink_ativo": false
+    },
+    "instabilidade_atitude": {
+        "descricao": "Desvio orbital severo que compromete o alinhamento óptico com a Terra.",
+        "temperatura_payload": 22.0,
+        "bateria": 81.0,
+        "ndvi_calibration": 0.38,
+        "armazenamento": 48.0,
+        "estabilidade_atitude": 0.22,
+        "downlink_ativo": true
+    },
+    "armazenamento_cheio": {
+        "descricao": "Memória interna de imagens cheia e transmissão terrestre offline.",
+        "temperatura_payload": 24.5,
+        "bateria": 90.0,
+        "ndvi_calibration": 0.96,
+        "armazenamento": 96.5,
+        "estabilidade_atitude": 0.01,
+        "downlink_ativo": false
+    }
+}

@@ -1,0 +1,6 @@
+# Dependências oficiais da Global Solution 2026.1 - Mission Control AI
+ollama==0.6.2
+python-dotenv==1.0.1
+rich==13.9.4
+prompt-toolkit==3.0.52
+pyfiglet==1.0.4
